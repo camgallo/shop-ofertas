@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Jogo de 4 xícaras e pires de vidro com borda dourada 200 ml Pétale">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b2416"/>
+      <stop offset="0.55" stop-color="#2a180e"/>
+      <stop offset="1" stop-color="#120b07"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="0.5" stop-color="#f6c453"/>
+      <stop offset="1" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="tea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="1" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="tea2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#7c2d12"/>
+    </linearGradient>
+    <linearGradient id="coffee" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7c4a24"/>
+      <stop offset="1" stop-color="#1f130b"/>
+    </linearGradient>
+    <linearGradient id="coffee2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b3a1a"/>
+      <stop offset="1" stop-color="#120b07"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+      <stop offset="0" stop-color="#f6c453" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#f6c453" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="400" cy="430" r="320" fill="url(#glow)"/>
+
+  <!-- Cabeçalho -->
+  <text x="60" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="7" fill="#f6c453">PÉTALE</text>
+  <text x="60" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2" fill="#e7d3b0" opacity="0.8">CASA • CAFÉ &amp; CHÁ</text>
+
+  <!-- Selo 200 ml -->
+  <g transform="translate(688 120)">
+    <circle r="54" fill="url(#gold)"/>
+    <circle r="54" fill="none" stroke="#fef3c7" stroke-opacity="0.7" stroke-width="2"/>
+    <text y="-2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800" fill="#3b2416">200</text>
+    <text y="22" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#3b2416">ml</text>
+  </g>
+
+  <!-- Sombra/apoio -->
+  <ellipse cx="400" cy="596" rx="350" ry="34" fill="#000000" opacity="0.35"/>
+
+  <!-- Xícara 1 - chá -->
+  <g>
+    <path d="M126 318 C112 298 136 280 124 258" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="5" stroke-linecap="round"/>
+    <path d="M156 318 C142 298 166 280 154 258" fill="none" stroke="#ffffff" stroke-opacity="0.2" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="170" cy="590" rx="86" ry="26" fill="#ffffff" fill-opacity="0.1" stroke="#f6c453" stroke-width="3"/>
+    <ellipse cx="170" cy="590" rx="60" ry="16" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
+    <path d="M214 412 C262 406 262 486 208 494" fill="none" stroke="#f8fafc" stroke-opacity="0.5" stroke-width="12" stroke-linecap="round"/>
+    <path d="M116 380 H224 L212 532 Q170 558 128 532 Z" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2.5"/>
+    <path d="M123 388 H217 L207 528 Q170 548 133 528 Z" fill="url(#tea)"/>
+    <ellipse cx="170" cy="388" rx="47" ry="11" fill="#fcd34d" opacity="0.9"/>
+    <ellipse cx="170" cy="380" rx="54" ry="14" fill="none" stroke="url(#gold)" stroke-width="5"/>
+    <path d="M132 400 L141 518" stroke="#ffffff" stroke-opacity="0.4" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Xícara 2 - café -->
+  <g>
+    <ellipse cx="325" cy="590" rx="86" ry="26" fill="#ffffff" fill-opacity="0.1" stroke="#f6c453" stroke-width="3"/>
+    <ellipse cx="325" cy="590" rx="60" ry="16" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
+    <path d="M369 412 C417 406 417 486 363 494" fill="none" stroke="#f8fafc" stroke-opacity="0.5" stroke-width="12" stroke-linecap="round"/>
+    <path d="M271 380 H379 L367 532 Q325 558 283 532 Z" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2.5"/>
+    <path d="M278 388 H372 L362 528 Q325 548 288 528 Z" fill="url(#coffee)"/>
+    <ellipse cx="325" cy="388" rx="47" ry="11" fill="#a16207" opacity="0.9"/>
+    <ellipse cx="325" cy="380" rx="54" ry="14" fill="none" stroke="url(#gold)" stroke-width="5"/>
+    <path d="M287 400 L296 518" stroke="#ffffff" stroke-opacity="0.4" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Xícara 3 - chá -->
+  <g>
+    <path d="M436 318 C422 298 446 280 434 258" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="5" stroke-linecap="round"/>
+    <path d="M466 318 C452 298 476 280 464 258" fill="none" stroke="#ffffff" stroke-opacity="0.2" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="480" cy="590" rx="86" ry="26" fill="#ffffff" fill-opacity="0.1" stroke="#f6c453" stroke-width="3"/>
+    <ellipse cx="480" cy="590" rx="60" ry="16" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
+    <path d="M524 412 C572 406 572 486 518 494" fill="none" stroke="#f8fafc" stroke-opacity="0.5" stroke-width="12" stroke-linecap="round"/>
+    <path d="M426 380 H534 L522 532 Q480 558 438 532 Z" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2.5"/>
+    <path d="M433 388 H527 L517 528 Q480 548 443 528 Z" fill="url(#tea2)"/>
+    <ellipse cx="480" cy="388" rx="47" ry="11" fill="#fbbf24" opacity="0.9"/>
+    <ellipse cx="480" cy="380" rx="54" ry="14" fill="none" stroke="url(#gold)" stroke-width="5"/>
+    <path d="M442 400 L451 518" stroke="#ffffff" stroke-opacity="0.4" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Xícara 4 - café -->
+  <g>
+    <ellipse cx="635" cy="590" rx="86" ry="26" fill="#ffffff" fill-opacity="0.1" stroke="#f6c453" stroke-width="3"/>
+    <ellipse cx="635" cy="590" rx="60" ry="16" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
+    <path d="M679 412 C727 406 727 486 673 494" fill="none" stroke="#f8fafc" stroke-opacity="0.5" stroke-width="12" stroke-linecap="round"/>
+    <path d="M581 380 H689 L677 532 Q635 558 593 532 Z" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2.5"/>
+    <path d="M588 388 H682 L672 528 Q635 548 598 528 Z" fill="url(#coffee2)"/>
+    <ellipse cx="635" cy="388" rx="47" ry="11" fill="#78350f" opacity="0.9"/>
+    <ellipse cx="635" cy="380" rx="54" ry="14" fill="none" stroke="url(#gold)" stroke-width="5"/>
+    <path d="M597 400 L606 518" stroke="#ffffff" stroke-opacity="0.4" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Brilhos dourados -->
+  <g fill="#f6c453" opacity="0.85">
+    <path d="M120 230 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5 Z"/>
+    <path d="M700 320 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z"/>
+    <path d="M400 220 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z"/>
+  </g>
+
+  <text x="400" y="712" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="800" fill="#fdf6e3">JOGO 4 XÍCARAS + PIRES</text>
+  <text x="400" y="750" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1.5" fill="#f6c453">VIDRO • BORDA DOURADA • 200 ml</text>
+</svg>

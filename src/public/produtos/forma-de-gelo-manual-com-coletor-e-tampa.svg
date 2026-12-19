@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Forma de gelo manual com coletor e tampa, grande capacidade">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ecfeff"/>
+      <stop offset="0.55" stop-color="#e0f2fe"/>
+      <stop offset="1" stop-color="#ccfbf1"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5c48f"/>
+      <stop offset="1" stop-color="#d99a5b"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbe4ea"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#cbd5e1" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="drawer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0f2fe" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#bae6fd" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#bfdbfe"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="juice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="650" cy="132" r="130" fill="#99f6e4" opacity="0.45"/>
+  <circle cx="120" cy="560" r="160" fill="#bae6fd" opacity="0.5"/>
+  <circle cx="400" cy="380" r="290" fill="url(#glow)"/>
+
+  <!-- Bancada -->
+  <rect x="0" y="620" width="800" height="180" fill="url(#wood)"/>
+  <rect x="0" y="620" width="800" height="14" fill="#f8d3a5" opacity="0.75"/>
+  <path d="M0 684 Q200 668 400 684 T800 684" fill="none" stroke="#b97a3e" stroke-opacity="0.35" stroke-width="4"/>
+
+  <!-- Folhas de hortelã -->
+  <g fill="#10b981">
+    <path d="M92 250 C150 196 224 198 262 240 C210 250 160 282 128 330 C116 298 108 272 92 250 Z" opacity="0.85"/>
+    <path d="M64 292 C104 246 176 240 228 268 C178 284 138 318 112 366 C98 338 84 312 64 292 Z" opacity="0.65"/>
+  </g>
+
+  <!-- Sombra do aparelho -->
+  <ellipse cx="392" cy="612" rx="248" ry="28" fill="#0f172a" opacity="0.16"/>
+
+  <!-- Forma de gelo -->
+  <g>
+    <!-- Corpo -->
+    <rect x="184" y="262" width="418" height="336" rx="34" fill="url(#body)" stroke="#94a3b8" stroke-width="4"/>
+    <rect x="184" y="262" width="418" height="336" rx="34" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="3"/>
+
+    <!-- Tampa translúcida -->
+    <rect x="202" y="222" width="382" height="86" rx="30" fill="url(#lid)" stroke="#94a3b8" stroke-width="4"/>
+    <g fill="#bfdbfe" fill-opacity="0.75" stroke="#ffffff" stroke-width="2.5">
+      <rect x="232" y="246" width="38" height="38" rx="8"/>
+      <rect x="278" y="246" width="38" height="38" rx="8"/>
+      <rect x="486" y="246" width="38" height="38" rx="8"/>
+      <rect x="532" y="246" width="38" height="38" rx="8"/>
+      <rect x="255" y="268" width="38" height="34" rx="8" opacity="0.7"/>
+      <rect x="509" y="268" width="38" height="34" rx="8" opacity="0.7"/>
+    </g>
+
+    <!-- Botão central -->
+    <ellipse cx="393" cy="242" rx="58" ry="22" fill="#334155" opacity="0.35"/>
+    <rect x="357" y="220" width="72" height="26" rx="13" fill="#1e293b"/>
+    <rect x="365" y="224" width="56" height="10" rx="5" fill="#64748b"/>
+    <rect x="369" y="196" width="48" height="30" rx="14" fill="#334155"/>
+    <rect x="376" y="200" width="34" height="10" rx="5" fill="#94a3b8"/>
+
+    <!-- Cubos visíveis no compartimento superior -->
+    <g fill="url(#ice)" stroke="#93c5fd" stroke-width="2.5">
+      <rect x="218" y="320" width="44" height="44" rx="10"/>
+      <rect x="268" y="320" width="44" height="44" rx="10"/>
+      <rect x="318" y="320" width="44" height="44" rx="10"/>
+      <rect x="368" y="320" width="44" height="44" rx="10"/>
+      <rect x="418" y="320" width="44" height="44" rx="10"/>
+      <rect x="468" y="320" width="44" height="44" rx="10"/>
+      <rect x="518" y="320" width="44" height="44" rx="10"/>
+      <rect x="243" y="350" width="44" height="42" rx="10" opacity="0.85"/>
+      <rect x="343" y="350" width="44" height="42" rx="10" opacity="0.85"/>
+      <rect x="443" y="350" width="44" height="42" rx="10" opacity="0.85"/>
+      <rect x="543" y="350" width="34" height="42" rx="10" opacity="0.85"/>
+    </g>
+
+    <!-- Gaveta coletora -->
+    <rect x="212" y="418" width="362" height="150" rx="24" fill="url(#drawer)" stroke="#94a3b8" stroke-width="4"/>
+    <g fill="url(#ice)" stroke="#93c5fd" stroke-width="2.5">
+      <rect x="234" y="442" width="40" height="40" rx="9"/>
+      <rect x="280" y="442" width="40" height="40" rx="9"/>
+      <rect x="326" y="442" width="40" height="40" rx="9"/>
+      <rect x="372" y="442" width="40" height="40" rx="9"/>
+      <rect x="418" y="442" width="40" height="40" rx="9"/>
+      <rect x="464" y="442" width="40" height="40" rx="9"/>
+      <rect x="510" y="442" width="40" height="40" rx="9"/>
+      <rect x="252" y="482" width="40" height="40" rx="9" opacity="0.9"/>
+      <rect x="298" y="482" width="40" height="40" rx="9" opacity="0.9"/>
+      <rect x="344" y="482" width="40" height="40" rx="9" opacity="0.9"/>
+      <rect x="390" y="482" width="40" height="40" rx="9" opacity="0.9"/>
+      <rect x="436" y="482" width="40" height="40" rx="9" opacity="0.9"/>
+      <rect x="482" y="482" width="40" height="40" rx="9" opacity="0.9"/>
+      <rect x="316" y="520" width="38" height="32" rx="8" opacity="0.85"/>
+      <rect x="360" y="520" width="38" height="32" rx="8" opacity="0.85"/>
+      <rect x="404" y="520" width="38" height="32" rx="8" opacity="0.85"/>
+      <rect x="448" y="520" width="38" height="32" rx="8" opacity="0.85"/>
+    </g>
+    <!-- Puxador da gaveta -->
+    <rect x="344" y="558" width="98" height="16" rx="8" fill="#475569"/>
+    <rect x="352" y="561" width="82" height="6" rx="3" fill="#94a3b8"/>
+
+    <!-- Detalhes laterais -->
+    <rect x="184" y="398" width="418" height="8" fill="#cbd5e1" opacity="0.8"/>
+    <rect x="578" y="322" width="14" height="58" rx="7" fill="#94a3b8" opacity="0.65"/>
+  </g>
+
+  <!-- Copo com gelo e suco -->
+  <g transform="translate(624 356)">
+    <ellipse cx="52" cy="252" rx="60" ry="14" fill="#0f172a" opacity="0.14"/>
+    <path d="M8 22 H96 L84 238 Q52 256 20 238 Z" fill="#ffffff" fill-opacity="0.55" stroke="#ffffff" stroke-width="3"/>
+    <path d="M15 74 H89 L81 230 Q52 244 23 230 Z" fill="url(#juice)"/>
+    <g fill="#ffffff" fill-opacity="0.55" stroke="#ffffff" stroke-width="2">
+      <rect x="24" y="60" width="30" height="30" rx="7" transform="rotate(-10 39 75)"/>
+      <rect x="52" y="86" width="30" height="30" rx="7" transform="rotate(12 67 101)"/>
+      <rect x="26" y="112" width="30" height="30" rx="7" transform="rotate(8 41 127)"/>
+    </g>
+    <circle cx="58" cy="46" r="22" fill="#fb923c" stroke="#ffffff" stroke-width="4"/>
+    <g stroke="#ffffff" stroke-width="2" opacity="0.8">
+      <path d="M58 24 V68 M36 46 H80 M42 30 L74 62 M74 30 L42 62"/>
+    </g>
+  </g>
+
+  <!-- Fatias de laranja -->
+  <g transform="translate(128 566)">
+    <circle cx="0" cy="0" r="58" fill="#fb923c"/>
+    <circle cx="0" cy="0" r="48" fill="#fdba74"/>
+    <g stroke="#ffffff" stroke-width="3" opacity="0.8">
+      <path d="M0 -48 V48 M-48 0 H48 M-34 -34 L34 34 M34 -34 L-34 34"/>
+    </g>
+  </g>
+  <g transform="translate(212 602)">
+    <circle cx="0" cy="0" r="36" fill="#f97316"/>
+    <circle cx="0" cy="0" r="28" fill="#fdba74"/>
+    <path d="M0 -28 V28 M-28 0 H28" stroke="#ffffff" stroke-width="3" opacity="0.8"/>
+  </g>
+
+  <!-- Texto -->
+  <text x="400" y="708" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="800" fill="#0f3d4a">FORMA DE GELO MANUAL</text>
+  <text x="400" y="746" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1.2" fill="#0e7490">COM COLETOR E TAMPA • GRANDE CAPACIDADE</text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Camisa torcida do Palmeiras verde e branca com estampa em sublimação">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#064e3b"/>
+      <stop offset="0.55" stop-color="#047857"/>
+      <stop offset="1" stop-color="#022c22"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16a34a"/>
+      <stop offset="1" stop-color="#065f46"/>
+    </linearGradient>
+    <linearGradient id="greenDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#15803d"/>
+      <stop offset="1" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d1fae5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#a7f3d0" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#a7f3d0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="400" cy="350" r="330" fill="url(#glow)"/>
+  <g opacity="0.12" fill="#ffffff">
+    <path d="M400 30 L470 0 L430 320 Z"/>
+    <path d="M400 30 L330 0 L370 320 Z"/>
+  </g>
+
+  <!-- Camisa fundo (costas) -->
+  <g transform="translate(404 138) scale(0.92)">
+    <path d="M118 34 L196 8 Q230 58 264 8 L342 34 L404 136 L338 178 L308 128 V452 Q230 470 152 452 V128 L122 178 L56 136 Z" fill="url(#greenDark)" stroke="#022c22" stroke-width="4"/>
+    <!-- Manga -->
+    <path d="M118 34 L56 136 L122 178 L152 128" fill="#0b5a41"/>
+    <path d="M342 34 L404 136 L338 178 L308 128" fill="#0b5a41"/>
+    <!-- Gola -->
+    <path d="M196 8 Q230 62 264 8" fill="none" stroke="#f8fafc" stroke-width="12" stroke-linecap="round"/>
+    <!-- Estrelas -->
+    <g fill="#f8fafc">
+      <circle cx="186" cy="96" r="5"/><circle cx="206" cy="86" r="5"/><circle cx="230" cy="82" r="5"/>
+      <circle cx="254" cy="86" r="5"/><circle cx="274" cy="96" r="5"/>
+    </g>
+    <!-- Escudo estilizado -->
+    <circle cx="230" cy="152" r="44" fill="#f8fafc" stroke="#14532d" stroke-width="4"/>
+    <circle cx="230" cy="152" r="34" fill="#15803d"/>
+    <text x="230" y="168" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="800" fill="#f8fafc">P</text>
+    <!-- Nome -->
+    <text x="230" y="248" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="2" fill="#f8fafc">PALMEIRAS</text>
+    <!-- Patrocínio -->
+    <rect x="176" y="308" width="108" height="40" rx="10" fill="#ffffff" fill-opacity="0.14"/>
+    <text x="230" y="334" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="2" fill="#f8fafc">1914</text>
+    <!-- Faixa diagonal -->
+    <path d="M152 380 L308 300 V340 L152 420 Z" fill="#ffffff" fill-opacity="0.16"/>
+  </g>
+
+  <!-- Camisa frente -->
+  <g transform="translate(118 152) rotate(-4 210 230)">
+    <path d="M118 34 L196 8 Q230 58 264 8 L342 34 L404 136 L338 178 L308 128 V452 Q230 470 152 452 V128 L122 178 L56 136 Z" fill="url(#green)" stroke="#022c22" stroke-width="4"/>
+    <path d="M118 34 L56 136 L122 178 L152 128 Z" fill="#0f766e" opacity="0.55"/>
+    <path d="M342 34 L404 136 L338 178 L308 128 Z" fill="#0f766e" opacity="0.55"/>
+    <path d="M196 8 Q230 62 264 8" fill="none" stroke="#f8fafc" stroke-width="12" stroke-linecap="round"/>
+
+    <!-- Estrelas -->
+    <g fill="#f8fafc">
+      <circle cx="188" cy="92" r="5"/><circle cx="208" cy="82" r="5"/><circle cx="230" cy="78" r="5"/>
+      <circle cx="252" cy="82" r="5"/><circle cx="272" cy="92" r="5"/>
+    </g>
+
+    <!-- Escudo -->
+    <circle cx="230" cy="150" r="46" fill="#f8fafc" stroke="#14532d" stroke-width="4"/>
+    <circle cx="230" cy="150" r="36" fill="#15803d"/>
+    <text x="230" y="167" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="800" fill="#f8fafc">P</text>
+
+    <!-- Faixa diagonal PALMEIRAS -->
+    <g transform="rotate(-31 230 280)">
+      <rect x="64" y="248" width="332" height="62" rx="6" fill="url(#white)" stroke="#065f46" stroke-width="3"/>
+      <text x="230" y="291" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="5" fill="#065f46">PALMEIRAS</text>
+    </g>
+
+    <!-- Detalhes verde escuro -->
+    <path d="M152 420 L308 344 V372 L152 448 Z" fill="#052e22" opacity="0.35"/>
+    <text x="230" y="430" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="3" fill="#f8fafc">1914</text>
+  </g>
+
+  <!-- Brilhos -->
+  <g fill="#a7f3d0" opacity="0.85">
+    <path d="M680 210 l6 15 15 6 -15 6 -6 15 -6 -15 -15 -6 15 -6 Z"/>
+    <path d="M110 560 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5 Z"/>
+    <path d="M686 520 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4 Z"/>
+  </g>
+
+  <text x="400" y="704" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">CAMISA TORCIDA PALMEIRAS</text>
+  <text x="400" y="742" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1.5" fill="#a7f3d0">VERDE E BRANCO • SUBLIMAÇÃO</text>
+</svg>
