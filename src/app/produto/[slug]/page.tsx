@@ -9,8 +9,16 @@ import {
   formatarVendidos,
   getProdutoBySlug,
   getProdutosRelacionados,
+  getUrlCategoria,
   produtos,
 } from "@/lib/produtos";
+import {
+  SITE_NAME,
+  breadcrumbJsonLd,
+  jsonLd,
+  truncarDescricao,
+  urlAbsoluta,
+} from "@/lib/site";
 
 export const dynamicParams = false;
 
@@ -30,9 +38,27 @@ export async function generateMetadata({
     return { title: "Produto não encontrado" };
   }
 
+  const descricao = truncarDescricao(produto.descricao);
+  const url = `/produto/${produto.slug}/`;
+
   return {
     title: produto.nome,
-    description: produto.descricao,
+    description: descricao,
+    keywords: produto.tags,
+    alternates: { canonical: url },
+    openGraph: {
+      type: "website",
+      locale: "pt_BR",
+      url,
+      siteName: SITE_NAME,
+      title: produto.nome,
+      description: descricao,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: produto.nome,
+      description: descricao,
+    },
   };
 }
 
@@ -51,9 +77,39 @@ export default async function ProdutoPage({
   const desconto = calcularDesconto(produto);
   const relacionados = getProdutosRelacionados(produto);
   const parcela = produto.preco / 3;
+  const jsonLdProduto = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      name: produto.nome,
+      description: produto.descricao,
+      image: [urlAbsoluta(produto.imagem)],
+      sku: produto.id,
+      category: produto.categoria,
+      offers: {
+        "@type": "Offer",
+        url: produto.urlOferta,
+        priceCurrency: "BRL",
+        price: produto.preco.toFixed(2),
+        availability: "https://schema.org/InStock",
+        itemCondition: "https://schema.org/NewCondition",
+        seller: { "@type": "Organization", name: produto.loja },
+      },
+    },
+    breadcrumbJsonLd([
+      { nome: "Início", url: "/" },
+      { nome: produto.categoria, url: getUrlCategoria(produto.categoria) },
+      { nome: produto.nome, url: `/produto/${produto.slug}/` },
+    ]),
+  ];
 
   return (
     <main className="mx-auto max-w-7xl px-4 py-5 sm:px-6 sm:py-8">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLd(jsonLdProduto) }}
+      />
+
       <div className="mb-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 text-xs">
         <nav
           aria-label="Você está aqui"
@@ -64,7 +120,7 @@ export default async function ProdutoPage({
           </Link>
           <span aria-hidden="true">/</span>
           <Link
-            href="/#categorias"
+            href={getUrlCategoria(produto.categoria)}
             className="font-semibold hover:text-shopee"
           >
             {produto.categoria}
@@ -102,6 +158,7 @@ export default async function ProdutoPage({
               alt={produto.nome}
               width={800}
               height={800}
+              fetchPriority="high"
               className="h-full w-full object-cover"
             />
             {desconto > 0 && (

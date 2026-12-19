@@ -14,6 +14,39 @@ export function getCategorias(): string[] {
   );
 }
 
+export interface CategoriaInfo {
+  nome: string;
+  slug: string;
+  quantidade: number;
+}
+
+/** "Casa & Cozinha" -> "casa-cozinha"; "Eletrodomésticos" -> "eletrodomesticos" */
+export function slugifyCategoria(nome: string): string {
+  return normalizarTexto(nome)
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+export function getCategoriasComSlug(): CategoriaInfo[] {
+  return getCategorias().map((nome) => ({
+    nome,
+    slug: slugifyCategoria(nome),
+    quantidade: produtos.filter((produto) => produto.categoria === nome).length,
+  }));
+}
+
+export function getCategoriaBySlug(slug: string): CategoriaInfo | undefined {
+  return getCategoriasComSlug().find((categoria) => categoria.slug === slug);
+}
+
+export function getProdutosPorCategoria(nome: string): Produto[] {
+  return produtos.filter((produto) => produto.categoria === nome);
+}
+
+export function getUrlCategoria(nome: string): string {
+  return `/categoria/${slugifyCategoria(nome)}/`;
+}
+
 export function getProdutosRelacionados(produto: Produto, limite = 4): Produto[] {
   return produtos
     .filter((p) => p.slug !== produto.slug && p.categoria === produto.categoria)

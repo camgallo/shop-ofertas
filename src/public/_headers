@@ -1,0 +1,10 @@
+# O Next em output: "export" gera as imagens OG sem extensão (ex.: /opengraph-image).
+# O Cloudflare Pages define o Content-Type pela extensão; estas regras garantem image/png.
+
+/opengraph-image
+  Content-Type: image/png
+  Cache-Control: public, max-age=86400
+
+/produto/*/opengraph-image
+  Content-Type: image/png
+  Cache-Control: public, max-age=86400

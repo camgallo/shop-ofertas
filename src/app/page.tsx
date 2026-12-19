@@ -1,14 +1,69 @@
+import type { Metadata } from "next";
 import { Catalogo } from "@/components/Catalogo";
 import { DealsShelf } from "@/components/DealsShelf";
 import { MobileNav } from "@/components/MobileNav";
 import { calcularDesconto, produtos } from "@/lib/produtos";
+import {
+  SITE_DESCRIPTION,
+  SITE_KEYWORDS,
+  SITE_NAME,
+  SITE_TITLE,
+  jsonLd,
+  urlAbsoluta,
+} from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: { absolute: SITE_TITLE },
+  description: SITE_DESCRIPTION,
+  keywords: SITE_KEYWORDS,
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "pt_BR",
+    url: "/",
+    siteName: SITE_NAME,
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+  },
+};
 
 export default function HomePage() {
   const maiorDesconto = Math.max(...produtos.map(calcularDesconto));
+  const jsonLdHome = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: SITE_NAME,
+      url: urlAbsoluta("/"),
+      description: SITE_DESCRIPTION,
+      inLanguage: "pt-BR",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      name: "Ofertas em destaque",
+      numberOfItems: produtos.length,
+      itemListElement: produtos.map((produto, indice) => ({
+        "@type": "ListItem",
+        position: indice + 1,
+        url: urlAbsoluta(`/produto/${produto.slug}/`),
+        name: produto.nome,
+      })),
+    },
+  ];
 
   return (
     <>
       <main id="inicio" className="scroll-mt-16 pb-24 md:pb-10">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: jsonLd(jsonLdHome) }}
+        />
         <section className="relative overflow-hidden bg-gradient-to-br from-shopee via-[#f2542d] to-[#ff7337] text-white">
           <div
             aria-hidden="true"

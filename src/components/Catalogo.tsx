@@ -2,23 +2,25 @@
 
 import { useMemo, useRef, useState } from "react";
 import type { OrdemCatalogo, Produto } from "@/types/produto";
-import { normalizarTexto, ordenarProdutos } from "@/lib/produtos";
+import { normalizarTexto, ordenarProdutos, slugifyCategoria } from "@/lib/produtos";
+import { CategoryChips } from "./CategoryChips";
 import { EmptyState } from "./EmptyState";
 import { ProductGrid } from "./ProductGrid";
 
 export function Catalogo({ produtos }: { produtos: Produto[] }) {
   const [busca, setBusca] = useState("");
-  const [categoria, setCategoria] = useState("Todas");
   const [ordem, setOrdem] = useState<OrdemCatalogo>("relevancia");
   const inputRef = useRef<HTMLInputElement>(null);
 
   const categorias = useMemo(
-    () => [
-      "Todas",
-      ...Array.from(new Set(produtos.map((p) => p.categoria))).sort((a, b) =>
-        a.localeCompare(b, "pt-BR"),
-      ),
-    ],
+    () =>
+      Array.from(new Set(produtos.map((p) => p.categoria)))
+        .sort((a, b) => a.localeCompare(b, "pt-BR"))
+        .map((nome) => ({
+          nome,
+          slug: slugifyCategoria(nome),
+          quantidade: produtos.filter((p) => p.categoria === nome).length,
+        })),
     [produtos],
   );
 
@@ -26,9 +28,6 @@ export function Catalogo({ produtos }: { produtos: Produto[] }) {
     const termo = normalizarTexto(busca);
 
     const lista = produtos.filter((produto) => {
-      if (categoria !== "Todas" && produto.categoria !== categoria) {
-        return false;
-      }
       if (!termo) return true;
 
       const alvo = normalizarTexto(
@@ -44,13 +43,12 @@ export function Catalogo({ produtos }: { produtos: Produto[] }) {
     });
 
     return ordenarProdutos(lista, ordem);
-  }, [produtos, busca, categoria, ordem]);
+  }, [produtos, busca, ordem]);
 
-  const temFiltro = busca !== "" || categoria !== "Todas" || ordem !== "relevancia";
+  const temFiltro = busca !== "" || ordem !== "relevancia";
 
   function limparFiltros() {
     setBusca("");
-    setCategoria("Todas");
     setOrdem("relevancia");
     inputRef.current?.focus();
   }
@@ -91,27 +89,7 @@ export function Catalogo({ produtos }: { produtos: Produto[] }) {
       </div>
 
       <div id="categorias" className="mt-4 scroll-mt-24">
-        <div className="no-scrollbar flex gap-2 overflow-x-auto pb-1">
-          {categorias.map((item) => {
-            const ativo = categoria === item;
-            return (
-              <button
-                key={item}
-                type="button"
-                onClick={() => setCategoria(item)}
-                aria-pressed={ativo}
-                className={[
-                  "shrink-0 rounded-full border px-3.5 py-2 text-xs font-bold transition sm:text-sm",
-                  ativo
-                    ? "border-shopee bg-shopee text-white shadow-sm"
-                    : "border-black/10 bg-white text-muted hover:border-shopee/40 hover:text-shopee",
-                ].join(" ")}
-              >
-                {item}
-              </button>
-            );
-          })}
-        </div>
+        <CategoryChips categorias={categorias} />
       </div>
 
       <div className="mt-5 flex flex-wrap items-end justify-between gap-3">
